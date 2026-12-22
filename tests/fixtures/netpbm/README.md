@@ -21,7 +21,7 @@ pamtopfm: Built by Debian
 
 Package source: [Ubuntu netpbm-free 11.05.02](https://launchpad.net/ubuntu/+source/netpbm-free/2:11.05.02-1.1build1).
 The source images and generated fixtures are original test data provided under
-this repository's [MIT license](../../../LICENSE). No Netpbm executables or
+this repository's [MITNC-1.0 license](../../../LICENSE). No Netpbm executables or
 source code are vendored. Netpbm has component-specific licenses; the producing
 `converter/other/pamtopfm.c` is designated public domain in the package's
 `/usr/share/doc/netpbm/copyright` (Bryan Henderson, 2000, 2004, 2008).

@@ -6,7 +6,7 @@ Read and write Portable Float Map (PFM) images as NumPy arrays—from files or b
 [![Coverage gate: 100% statements and branches](https://img.shields.io/badge/coverage%20gate-100%25%20statements%20%2B%20branches-brightgreen)](https://github.com/MartinPeris/justPFM/blob/main/CONTRIBUTING.md#run-the-same-checks-as-ci)
 [![PyPI version](https://img.shields.io/pypi/v/justpfm)](https://pypi.org/project/justpfm/)
 [![Supported Python: 3.7–3.14](https://img.shields.io/badge/Python-3.7%E2%80%933.14-blue)](https://github.com/MartinPeris/justPFM/blob/main/SUPPORT.md)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](https://github.com/MartinPeris/justPFM/blob/main/LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/license-MITNC--1.0-red)](https://github.com/MartinPeris/justPFM/blob/main/LICENSE)
 
 [![Read baseline: 7.100 ms](https://img.shields.io/badge/read%20baseline-7.100%20ms-blue)](https://github.com/MartinPeris/justPFM/blob/main/BENCHMARKS.md#recorded-baseline)
 [![Write baseline: 16.510 ms](https://img.shields.io/badge/write%20baseline-16.510%20ms-blue)](https://github.com/MartinPeris/justPFM/blob/main/BENCHMARKS.md#recorded-baseline)
@@ -21,7 +21,7 @@ Coverage badge shows the enforced gate, not a live measurement.
 - Grayscale and RGB float32 images, with both byte orders and strided arrays.
 - File I/O plus in-memory encoding and decoding; NumPy is the only runtime dependency.
 - Atomic file replacement and validated input, with an optional read-size limit.
-- Python **3.7–3.14**, type annotations, and MIT license.
+- Python **3.7–3.14**, type annotations, and the [MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/MartinPeris/justPFM/blob/main/LICENSE).
 
 ## Install
 
