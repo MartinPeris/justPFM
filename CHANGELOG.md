@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Change the license from MIT to the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
+
 ## 1.2.1 — 2026-09-18
 
 - Consolidate package metadata, version, dependencies, extras, and package-data
