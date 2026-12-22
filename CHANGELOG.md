@@ -1,8 +1,14 @@
 # Changelog
 
-## Unreleased
+## 2.0.0 — 2026-12-22
 
-- Change the license from MIT to the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
+**Breaking licensing change**
+
+- justPFM now uses the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
+- Functionality, API, dependencies and supported Python versions are unchanged.
+- If you require the original MIT license, pin `justpfm==1.2.1`.
+
+See [#58](https://github.com/MartinPeris/justPFM/issues/58) for the rationale.
 
 ## 1.2.1 — 2026-09-18
 
